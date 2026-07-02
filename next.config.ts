@@ -1,7 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: [
+    "@lancedb/lancedb",
+    "@langchain/textsplitters",
+    "@langchain/core",
+    "apache-arrow",
+    "mammoth",
+    "pdf-parse",
+  ],
 };
 
 export default nextConfig;
